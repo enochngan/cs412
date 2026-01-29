@@ -1,0 +1,13 @@
+<!--
+    File: quote.html
+    Author: Enoch Ngan (engan@bu.edu), 1/29/2026
+    Description: Displays the Nelson Mandela quote of the day with image.
+-->
+{% extends 'quotes/base.html' %}
+{% load static %}
+
+{% block content %}
+    <h1>Nelson Mandela Quote of the Day</h1>
+    <img src="{{ image }}" alt="image" width="300">
+    <p>{{quote}}</p>
+{% endblock %}

@@ -1,0 +1,25 @@
+<!--
+    File: base.html
+    Author: Enoch Ngan (engan@bu.edu), 1/29/2026
+    Description: Base template for the Nelson Mandela quotes application.
+-->
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Nelson Mandela Quote of the Day</title>
+        <link rel="stylesheet" href="{% static 'styles.css' %}">
+    </head>
+    <body>
+        <nav>
+            <li><a href="{% url 'quote_home' %}">Home</a></li>
+            <li><a href="{% url 'quote_quote' %}">Quote of the Day</a></li>
+            <li><a href="{% url 'quote_show_all' %}">Show All Quotes</a></li>
+            <li><a href="{% url 'quote_about' %}">About</a></li>
+        </nav>
+        
+        {% block content %} 
+        <!-- Page-specific content goes here -->
+        {% endblock %}
+    </body>
+</html>

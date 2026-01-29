@@ -1,0 +1,20 @@
+<!--
+    File: about.html
+    Author: Enoch Ngan (engan@bu.edu), 1/29/2026
+    Description: Displays information about Nelson Mandela.
+-->
+{% extends 'quotes/base.html' %}
+{% block content %} 
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>About Nelson Mandela</title>
+        <link rel="stylesheet" href="{% static 'styles.css' %}">
+    </head>
+    <body>
+        <h1>About Nelson Mandela</h1>
+        <p>Nelson Mandela was a South African anti-apartheid revolutionary, political leader, and statesman who played a central role in ending decades of institutionalized racial segregation in South Africa. Born in 1918, he became a prominent leader of the African National Congress and spent 27 years in prison for opposing the apartheid regime. Despite this long imprisonment, Mandela emerged committed to reconciliation rather than revenge, advocating for unity between South Africa’s deeply divided racial groups. In 1994, he became the country’s first Black president in its first multiracial democratic election. Mandela’s leadership, moral authority, and dedication to justice and equality made him a global symbol of resistance to oppression and the power of forgiveness.</p>
+    </body>
+</html>
+{% endblock %}
